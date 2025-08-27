@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+table {
+  width: 80%;
+  border: 1 px solid black;
+  border-collapse: collapse;
+  height: 450px;
+}
+
+td {
+  border: 6px solid black;
+}
+
+.center {
+  width: min(100% - 40px, 600px);
+  margin-inline: auto;
+}
+
+.two {
+  width: 25%;
+}
+
+.second,
+.third {
+  height: 10%;
+}
+
+.black_square {
+  width: 10%;
+  background-color: black;
+}
+
+
+.four_long {
+  width: 5%;
+}
+
+
+.yellow_small,
+.yellow_last,
+.yellow_square {
+  background-color: yellow;
+}
+
+.red_square,
+.red_rect {
+  background-color: red;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.black_rect {
+  background-color: black;
+}
+
+.four,
+.five,
+.first_row,
+.one_two {
+  height: 5%;
+}
+
+.sixth_row {
+  height: 7%;
+}
+
+.last_row {
+  height: 5%;
+}
